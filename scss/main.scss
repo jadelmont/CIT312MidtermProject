@@ -1,0 +1,111 @@
+
+$deep-cocoa: #3B2F2F;
+$milk-chocolate: #8B5A2B;
+$cream-beige: #F7E7CE;
+$caramel: #D9A066;
+$pink-accent: #E7A8A1;
+
+
+$main-font: 'Arial', sans-serif;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: $main-font;
+    background-color: $cream-beige;
+    color: $deep-cocoa;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: $milk-chocolate;
+    color: white;
+
+    .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+
+    .hamburger {
+        font-size: 1.8rem;
+        color: white;
+        text-decoration: none;
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 60%;
+        height: 100%;
+        background-color: $deep-cocoa;
+        padding: 2rem;
+        transform: translateX(100%);
+        transition: 0.3s ease;
+
+        ul {
+            list-style: none;
+
+            li {
+                margin: 1.5rem 0;
+
+                a {
+                    color: white;
+                    text-decoration: none;
+                    font-size: 1.2rem;
+                }
+            }
+        }
+
+        .close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            font-size: 2rem;
+            color: white;
+            text-decoration: none;
+        }
+    }
+
+    
+    #navbar:target {
+        transform: translateX(0);
+    }
+}
+
+
+.hero {
+    text-align: center;
+    padding: 2rem;
+
+    img {
+        width: 100%;
+        max-width: 500px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        margin-top: 1rem;
+        font-size: 2rem;
+        color: $milk-chocolate;
+    }
+}
+
+
+.intro {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}

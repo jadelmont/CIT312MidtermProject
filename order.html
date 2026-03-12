@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order CHONK</title>
+
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Order Form</div>
+
+        <a class="hamburger" href="#navbar">
+            <i class="fa fa-bars"></i>
+        </a>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bars.html">CHONK Bars</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+
+            <a class="close" href="#">
+                <i class="fa fa-close"></i>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="submitted" class="submit-box">
+            Your order has been submitted!
+        </div>
+
+        <form class="order-form" action="#submitted">
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Favorite:</label>
+            <select required>
+                <option value="">Select a CHONK bar</option>
+                <option>Triple Chonk</option>
+                <option>Midnight Chonk</option>
+                <option>Caramel Chonk Swirl</option>
+                <option>Velvet Crunch Bar</option>
+                <option>Chonkberry Burst</option>
+                <option>Peanut Butter Stack Chonk</option>
+            </select>
+
+            <label>Quantity:</label>
+            <input type="number" min="1" max="20" required>
+
+            <label>Pickup Date:</label>
+            <input type="date" required>
+
+            <label>Message:</label>
+            <textarea></textarea>
+
+            <button type="submit">Submit Order</button>
+        </form>
+    </main>
+
+    <footer>
+        © 2026 CHONK
+    </footer>
+
+</body>
+</html>
+
